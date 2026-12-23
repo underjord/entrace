@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.3
+
+- Scope `nstandard` to the `:dev` and `:test` environments so it is no longer pulled in as a dependency of the released package.
+- Update dependencies.
+
 ## v0.2.2
 
 - Improve quick install

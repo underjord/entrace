@@ -4,7 +4,7 @@ defmodule Entrace.MixProject do
   def project do
     [
       app: :entrace,
-      version: "0.2.2",
+      version: "0.2.3",
       elixir: "~> 1.17",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,
@@ -81,7 +81,7 @@ defmodule Entrace.MixProject do
 
   defp deps do
     [
-      {:nstandard, "~> 0.2"},
+      {:nstandard, "~> 0.5", only: [:dev, :test], runtime: false},
       {:igniter, "~> 0.6", only: [:dev, :test]},
       {:ex2ms, "~> 1.7"},
       {:ex_doc, "~> 0.40", only: [:dev, :test], runtime: false},
